@@ -1,0 +1,4 @@
+# just_mods_shi_for_you
+here are the shi you need 
+AND IF YOU MAKE VIDEOS ABOUT THE STUFF I SHOW YOURE ASS I WONT BE VERY FUCKING HAPPY IF YOU DONT GIVE CREDIT!
+thanks
